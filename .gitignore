@@ -1,0 +1,42 @@
+# Gradle
+.gradle/
+build/
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Serenity Reports
+target/
+serenity-results/
+
+# Logs
+*.log
+logs/
+
+# Test Results
+test-results/
+cucumber-reports/
+
+# WebDriver Binaries
+chromedriver*
+geckodriver*
+edgedriver*
+
+# Maven (if switching to Maven)
+.mvn/
+mvnw
+mvnw.cmd
